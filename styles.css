@@ -1,0 +1,59 @@
+body {margin: auto;background:linear-gradient(to right, #ff5f6d,#845ec2);}
+#container{ 
+width: 600px;
+height: 400px;
+padding: 20px;
+border: 4px solid black;
+display: block;}
+.SecondDiv {text-align-last: right;
+position: absolute;
+top:10px;
+right: 10px;
+width:300px;}
+h1 { font-size: 75px;
+    text-align: center;font-family:'Courier New', Courier, monospace;
+color: hotpink}
+h2 { font-size: 50px;
+    text-align-last: center; right: auto;color: orange;padding: 20px;font-family:'Courier New', Courier, monospace;}
+p {font-size: 20px; text-align-last: center; }
+h4 {
+    text-align-last: center;
+    font-size: 30px;
+    }
+.info
+{ margin-top: 20px;
+    font-size: 35px;
+text-align-last:center;}
+.calendar
+{ text-align-last: center;}
+img { text-align-last: center;width: 700px}
+.RSVP
+{ margin: 15px;
+position: absolute;
+    display: block;
+    padding: 20px;}
+h3 {font-size: 60px;
+    text-align: center;font-family:'Courier New', Courier, monospace;
+    color: purple;display: block}
+p2 {font-size: 30px;
+    text-align: center;font-family:'Courier New', Courier, monospace;
+    color: purple;display: block}
+h4 {font-size: 60px;
+    text-align: center;font-family:'Courier New', Courier, monospace;
+    color: purple;display: block}
+
+p1 {font-size: 50px;
+    font-family:'Courier New', Courier, monospace;
+    color: red; text-align-last: center;display: block}
+p3{font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    color: purple; text-align-last: center;display: block}
+p3{font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    color: purple; text-align-last: center;display: block}
+p4{font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    color: purple; text-align-last: center;display: block}
+a {font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    color: purple; text-align-last: center;display: block}
